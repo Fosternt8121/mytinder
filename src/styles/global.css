@@ -1,0 +1,241 @@
+/* ============================================================
+   Находка — глобальные стили, темы, переменные
+   ============================================================ */
+
+:root {
+  color-scheme: dark;
+
+  --font-sans: 'Manrope', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Unbounded', 'Manrope', system-ui, sans-serif;
+
+  --bg: #0f0a1e;
+  --surface: rgba(31, 22, 56, 0.66);
+  --surface-strong: rgba(36, 26, 64, 0.94);
+  --surface-soft: rgba(255, 255, 255, 0.06);
+  --surface-tint: rgba(167, 139, 250, 0.09);
+  --border: rgba(196, 181, 253, 0.14);
+  --border-strong: rgba(196, 181, 253, 0.3);
+
+  --text: #f5f0ff;
+  --text-2: #b7a8d9;
+  --text-3: #80719f;
+
+  --primary: #a78bfa;
+  --primary-2: #c084fc;
+  --primary-soft: rgba(167, 139, 250, 0.16);
+  --accent: #f472b6;
+  --accent-strong: #f9a8d4;
+  --accent-soft: rgba(244, 114, 182, 0.16);
+  --mint: #34d399;
+  --sky: #38bdf8;
+  --amber: #fbbf24;
+
+  --grad-primary: linear-gradient(135deg, #7c3aed 0%, #a855f7 45%, #ec4899 100%);
+  --grad-like: linear-gradient(135deg, #f472b6 0%, #fb7185 100%);
+  --grad-text: linear-gradient(120deg, #c4b5fd 0%, #f0abfc 55%, #fda4af 100%);
+
+  --shadow-card: 0 28px 70px -34px rgba(0, 0, 0, 0.85), 0 4px 18px -8px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --shadow-soft: 0 12px 34px -18px rgba(0, 0, 0, 0.75);
+  --shadow-float: 0 22px 50px -18px rgba(0, 0, 0, 0.8);
+  --shadow-glow: 0 0 40px rgba(168, 85, 247, 0.45);
+
+  --glass-blur: 18px;
+  --radius-xl: 30px;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+
+  --focus: #c4b5fd;
+  --scrim: rgba(6, 3, 14, 0.7);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f6f2ff;
+  --surface: rgba(255, 255, 255, 0.76);
+  --surface-strong: rgba(255, 255, 255, 0.95);
+  --surface-soft: rgba(124, 58, 237, 0.05);
+  --surface-tint: rgba(124, 58, 237, 0.055);
+  --border: rgba(124, 58, 237, 0.13);
+  --border-strong: rgba(124, 58, 237, 0.24);
+  --text: #22153d;
+  --text-2: #6a5a8c;
+  --text-3: #9a8bb8;
+  --primary: #7c3aed;
+  --primary-soft: rgba(124, 58, 237, 0.12);
+  --accent-strong: #db2777;
+  --scrim: rgba(21, 12, 43, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.45;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--bg);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+a {
+  color: var(--primary);
+}
+
+img,
+svg {
+  display: block;
+}
+
+::selection {
+  background: rgba(168, 85, 247, 0.35);
+  color: var(--text);
+}
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(168, 85, 247, 0.4) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(168, 85, 247, 0.5), rgba(236, 72, 153, 0.5));
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+/* Фон приложения */
+.app-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    radial-gradient(1100px 700px at 8% -8%, rgba(124, 58, 237, 0.4), transparent 60%),
+    radial-gradient(900px 700px at 100% 6%, rgba(219, 39, 119, 0.26), transparent 62%),
+    radial-gradient(800px 600px at 50% 112%, rgba(56, 189, 248, 0.14), transparent 60%),
+    linear-gradient(180deg, #0d081b 0%, #130c25 45%, #1a0f2f 100%);
+}
+
+.app-bg__glow {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.5;
+  animation: glowFloat 16s ease-in-out infinite alternate;
+}
+
+.app-bg__glow--1 {
+  width: 44vmax;
+  height: 44vmax;
+  left: -14vmax;
+  top: -12vmax;
+  background: #7c3aed;
+}
+
+.app-bg__glow--2 {
+  width: 38vmax;
+  height: 38vmax;
+  right: -12vmax;
+  bottom: -14vmax;
+  background: #db2777;
+  animation-delay: -6s;
+}
+
+@keyframes glowFloat {
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+  to {
+    transform: translate(4vmax, 3vmax) scale(1.1);
+  }
+}
+
+/* Каркас */
+.app {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

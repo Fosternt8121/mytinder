@@ -1,0 +1,1587 @@
+{
+ "movies": [
+  {
+   "kind": "movie",
+   "title": "Inception",
+   "year": "2010",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Adventure",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "rating": 8.8,
+   "runtime": "148 min",
+   "director": "Christopher Nolan",
+   "actors": "Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page",
+   "plot": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster."
+  },
+  {
+   "kind": "movie",
+   "title": "Interstellar",
+   "year": "2014",
+   "poster": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "rating": 8.7,
+   "runtime": "169 min",
+   "director": "Christopher Nolan",
+   "actors": "Matthew McConaughey, Anne Hathaway, Jessica Chastain",
+   "plot": "In a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity."
+  },
+  {
+   "kind": "movie",
+   "title": "The Matrix",
+   "year": "1999",
+   "poster": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "rating": 8.7,
+   "runtime": "136 min",
+   "director": "Lana Wachowski, Lilly Wachowski",
+   "actors": "Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss",
+   "plot": "A computer hacker discovers that his life is nothing more than an elaborate simulation run by an evil AI."
+  },
+  {
+   "kind": "movie",
+   "title": "Titanic",
+   "year": "1997",
+   "poster": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "rating": 8,
+   "runtime": "194 min",
+   "director": "James Cameron",
+   "actors": "Leonardo DiCaprio, Kate Winslet, Billy Zane",
+   "plot": "A young aristocrat falls in love with a poor artist aboard the luxurious, ill-fated RMS Titanic."
+  },
+  {
+   "kind": "movie",
+   "title": "La La Land",
+   "year": "2016",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMDllYjliOTUtMDJjZC00ODIzLWJmNGMtOWI2NzQxMjA2NzdlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+   ],
+   "rating": 8,
+   "runtime": "128 min",
+   "director": "Damien Chazelle",
+   "actors": "Ryan Gosling, Emma Stone, Rosemarie DeWitt",
+   "plot": "When Sebastian, a pianist, and Mia, an actress, follow their passion and achieve success in their respective fields, they find themselves torn between their love for each other and their careers."
+  },
+  {
+   "kind": "movie",
+   "title": "Avatar",
+   "year": "2009",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMDEzMmQwZjctZWU2My00MWNlLWE0NjItMDJlYTRlNGJiZjcyXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "rating": 7.9,
+   "runtime": "162 min",
+   "director": "James Cameron",
+   "actors": "Sam Worthington, Zoe Saldaña, Sigourney Weaver",
+   "plot": "A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home."
+  },
+  {
+   "kind": "movie",
+   "title": "Gladiator",
+   "year": "2000",
+   "poster": "https://m.media-amazon.com/images/M/MV5BYWQ4YmNjYjEtOWE1Zi00Y2U4LWI4NTAtMTU0MjkxNWQ1ZmJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 8.5,
+   "runtime": "155 min",
+   "director": "Ridley Scott",
+   "actors": "Russell Crowe, Joaquin Phoenix, Connie Nielsen",
+   "plot": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery."
+  },
+  {
+   "kind": "movie",
+   "title": "Joker",
+   "year": "2019",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNzY3OWQ5NDktNWQ2OC00ZjdlLThkMmItMDhhNDk3NTFiZGU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Drama"
+   ],
+   "rating": 8.3,
+   "runtime": "122 min",
+   "director": "Todd Phillips",
+   "actors": "Joaquin Phoenix, Robert De Niro, Zazie Beetz",
+   "plot": "Arthur Fleck, a party clown and a failed stand-up comedian, leads an impoverished life with his ailing mother. However, when society shuns him and brands him as a freak, he decides to embrace the life of chaos in Gotham City."
+  },
+  {
+   "kind": "movie",
+   "title": "The Dark Knight",
+   "year": "2008",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "rating": 9.1,
+   "runtime": "152 min",
+   "director": "Christopher Nolan",
+   "actors": "Christian Bale, Heath Ledger, Aaron Eckhart",
+   "plot": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness."
+  },
+  {
+   "kind": "movie",
+   "title": "Forrest Gump",
+   "year": "1994",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "rating": 8.8,
+   "runtime": "142 min",
+   "director": "Robert Zemeckis",
+   "actors": "Tom Hanks, Robin Wright, Gary Sinise",
+   "plot": "The history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart."
+  },
+  {
+   "kind": "movie",
+   "title": "The Shawshank Redemption",
+   "year": "1994",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+   "genres": [
+    "Drama"
+   ],
+   "rating": 9.3,
+   "runtime": "142 min",
+   "director": "Frank Darabont",
+   "actors": "Tim Robbins, Morgan Freeman, Bob Gunton",
+   "plot": "After a banker is sentenced to life in Shawshank Prison, he forms an unlikely friendship with a seasoned inmate and clings to hope amid cruelty and corruption."
+  },
+  {
+   "kind": "movie",
+   "title": "Fight Club",
+   "year": "1999",
+   "poster": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 8.8,
+   "runtime": "139 min",
+   "director": "David Fincher",
+   "actors": "Brad Pitt, Edward Norton, Meat Loaf",
+   "plot": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more."
+  },
+  {
+   "kind": "movie",
+   "title": "Pulp Fiction",
+   "year": "1994",
+   "poster": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "rating": 8.8,
+   "runtime": "154 min",
+   "director": "Quentin Tarantino",
+   "actors": "John Travolta, Uma Thurman, Samuel L. Jackson",
+   "plot": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption."
+  },
+  {
+   "kind": "movie",
+   "title": "Parasite",
+   "year": "2019",
+   "poster": "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 8.5,
+   "runtime": "132 min",
+   "director": "Bong Joon Ho",
+   "actors": "Song Kang-ho, Lee Sun-kyun, Cho Yeo-jeong",
+   "plot": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan."
+  },
+  {
+   "kind": "movie",
+   "title": "Whiplash",
+   "year": "2014",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMDFjOWFkYzktYzhhMC00NmYyLTkwY2EtYjViMDhmNzg0OGFkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "rating": 8.5,
+   "runtime": "106 min",
+   "director": "Damien Chazelle",
+   "actors": "Miles Teller, J.K. Simmons, Melissa Benoist",
+   "plot": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential."
+  },
+  {
+   "kind": "movie",
+   "title": "The Grand Budapest Hotel",
+   "year": "2014",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMzM5NjUxOTEyMl5BMl5BanBnXkFtZTgwNjEyMDM0MDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 8.1,
+   "runtime": "99 min",
+   "director": "Wes Anderson",
+   "actors": "Ralph Fiennes, F. Murray Abraham, Mathieu Amalric",
+   "plot": "The owner of an aging high-class hotel regales a writer with tales of serving as a lobby boy under an exceptional concierge in the hotel's glory years."
+  },
+  {
+   "kind": "movie",
+   "title": "Coco",
+   "year": "2017",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMDIyM2E2NTAtMzlhNy00ZGUxLWI1NjgtZDY5MzhiMDc5NGU3XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 8.4,
+   "runtime": "105 min",
+   "director": "Adrian Molina, Lee Unkrich",
+   "actors": "Anthony Gonzalez, Gael García Bernal, Benjamin Bratt",
+   "plot": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer."
+  },
+  {
+   "kind": "movie",
+   "title": "Up",
+   "year": "2009",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNmI1ZTc5MWMtMDYyOS00ZDc2LTkzOTAtNjQ4NWIxNjYyNDgzXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": 8.3,
+   "runtime": "96 min",
+   "director": "Pete Docter, Bob Peterson",
+   "actors": "Edward Asner, Jordan Nagai, John Ratzenberger",
+   "plot": "A grumpy old man turns his house into an airship using balloons and flies off to South America with a young stowaway."
+  },
+  {
+   "kind": "movie",
+   "title": "Spirited Away",
+   "year": "2003",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNTEyNmEwOWUtYzkyOC00ZTQ4LTllZmUtMjk0Y2YwOGUzYjRiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ],
+   "rating": 8.6,
+   "runtime": "124 min",
+   "director": "Hayao Miyazaki",
+   "actors": "Miyu Irino, Rumi Hiiragi, Mari Natsuki",
+   "plot": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches and spirits, and where humans are changed into beasts."
+  },
+  {
+   "kind": "movie",
+   "title": "Your Name",
+   "year": "2015",
+   "poster": "https://m.media-amazon.com/images/M/MV5BYzY1OWZiN2YtMWU3My00M2YyLWI1M2EtNTljMTMwMzM5NDQ0XkEyXkFqcGc@._V1_QL75_UY562_CR318,0,380,562_.jpg",
+   "genres": [
+    "Short"
+   ],
+   "rating": 8.9,
+   "runtime": "22 min",
+   "director": "Megumi Shiraishi",
+   "actors": "",
+   "plot": "Ibe Riki and Riko Takeo are preparing for a wedding ceremony."
+  },
+  {
+   "kind": "movie",
+   "title": "The Notebook",
+   "year": "2004",
+   "poster": "https://m.media-amazon.com/images/M/MV5BZjE0ZjgzMzYtMTAxYi00NGMzLThmZDktNzFlMzA2MWRmYWQ0XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "rating": 7.8,
+   "runtime": "123 min",
+   "director": "Nick Cassavetes",
+   "actors": "Gena Rowlands, James Garner, Rachel McAdams",
+   "plot": "An elderly man reads to a woman with dementia the story of two young lovers whose romance is threatened by the difference in their respective social classes."
+  },
+  {
+   "kind": "movie",
+   "title": "Slumdog Millionaire",
+   "year": "2008",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTE5ZTRkYWEtZmU5MC00NDJjLTk3NmUtZGJlYTM2MmQ3NTJkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Romance"
+   ],
+   "rating": 8,
+   "runtime": "120 min",
+   "director": "Danny Boyle, Loveleen Tandan",
+   "actors": "Dev Patel, Freida Pinto, Saurabh Shukla",
+   "plot": "When a teenager from the slums of Mumbai is interrogated about his suspicious performance on a quiz show, he revisits various events from his past to explain how he knew all the answers."
+  }
+ ],
+ "series": [
+  {
+   "kind": "series",
+   "title": "Breaking Bad",
+   "year": "2008-2013",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "rating": 9.5,
+   "runtime": "49 min",
+   "director": "",
+   "actors": "Bryan Cranston, Aaron Paul, Anna Gunn",
+   "plot": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student to secure his family's future."
+  },
+  {
+   "kind": "series",
+   "title": "Stranger Things",
+   "year": "2016-2025",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMjEzMDAxOTUyMV5BMl5BanBnXkFtZTgwNzAxMzYzOTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "rating": 8.6,
+   "runtime": "51 min",
+   "director": "",
+   "actors": "Millie Bobby Brown, Finn Wolfhard, Winona Ryder",
+   "plot": "In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries."
+  },
+  {
+   "kind": "series",
+   "title": "Friends",
+   "year": "1994-2004",
+   "poster": "https://m.media-amazon.com/images/M/MV5BOTU2YmM5ZjctOGVlMC00YTczLTljM2MtYjhlNGI5YWMyZjFkXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "rating": 8.8,
+   "runtime": "22 min",
+   "director": "",
+   "actors": "Jennifer Aniston, Courteney Cox, Lisa Kudrow",
+   "plot": "The personal and professional lives of six friends living in the Manhattan borough of New York City."
+  },
+  {
+   "kind": "series",
+   "title": "The Office",
+   "year": "2005-2013",
+   "poster": "https://m.media-amazon.com/images/M/MV5BZjQwYzBlYzUtZjhhOS00ZDQ0LWE0NzAtYTk4MjgzZTNkZWEzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+   "genres": [
+    "Comedy"
+   ],
+   "rating": 9,
+   "runtime": "22 min",
+   "director": "",
+   "actors": "Steve Carell, Jenna Fischer, John Krasinski",
+   "plot": "A mockumentary on a group of typical office workers, where the workday consists of ego clashes, inappropriate behavior, tedium and romance."
+  },
+  {
+   "kind": "series",
+   "title": "Dark",
+   "year": "2017-2020",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 8.7,
+   "runtime": "60 min",
+   "director": "",
+   "actors": "Louis Hofmann, Karoline Eichhorn, Lisa Vicari",
+   "plot": "A family saga with a supernatural twist, set in a German town where the disappearance of two young children exposes the relationships among four families."
+  },
+  {
+   "kind": "series",
+   "title": "Sherlock",
+   "year": "2010-2017",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMjRhZDdjMDYtMTg5Yy00NGI4LWI3ZDgtYjNkNDc4MzJkNDRjXkEyXkFqcGc@._V1_QL75_UY562_CR22,0,380,562_.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 9,
+   "runtime": "88 min",
+   "director": "",
+   "actors": "Benedict Cumberbatch, Martin Freeman, Una Stubbs",
+   "plot": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction."
+  },
+  {
+   "kind": "series",
+   "title": "The Crown",
+   "year": "2016-2023",
+   "poster": "https://m.media-amazon.com/images/M/MV5BODcyODZlZDMtZGE0Ni00NjBhLWJlYTAtZDdlNWY3MzkwMGVhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "rating": 8.6,
+   "runtime": "58 min",
+   "director": "",
+   "actors": "Claire Foy, Olivia Colman, Imelda Staunton",
+   "plot": "Follows the political rivalries and romances of Queen Elizabeth II's reign and the events that shaped Britain for the second half of the 20th century."
+  },
+  {
+   "kind": "series",
+   "title": "Peaky Blinders",
+   "year": "2013-2022",
+   "poster": "https://m.media-amazon.com/images/M/MV5BOGM0NGY3ZmItOGE2ZC00OWIxLTk0N2EtZWY4Yzg3ZDlhNGI3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "rating": 8.7,
+   "runtime": "60 min",
+   "director": "",
+   "actors": "Cillian Murphy, Paul Anderson, Sophie Rundle",
+   "plot": "A gangster family epic set in 1919 Birmingham, England; centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby."
+  },
+  {
+   "kind": "series",
+   "title": "Chernobyl",
+   "year": "2019",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNzU0OTI4YTQtNGQ1ZS00ZjA4LTg3MTMtZjkyZWNjN2RiZDJmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller"
+   ],
+   "rating": 9.3,
+   "runtime": "330 min",
+   "director": "",
+   "actors": "Jared Harris, Jessie Buckley, Stellan Skarsgård",
+   "plot": "In April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months."
+  },
+  {
+   "kind": "series",
+   "title": "Fleabag",
+   "year": "2016-2019",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMjA4MzU5NzQxNV5BMl5BanBnXkFtZTgwOTg3MDA5NzM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": 8.7,
+   "runtime": "27 min",
+   "director": "",
+   "actors": "Phoebe Waller-Bridge, Sian Clifford, Olivia Colman",
+   "plot": "Series adapted from the award-winning play about a young woman trying to cope with life in London whilst coming to terms with a recent tragedy."
+  },
+  {
+   "kind": "series",
+   "title": "Money Heist",
+   "year": "2017-2021",
+   "poster": "https://m.media-amazon.com/images/M/MV5BODdiNWI5ZjgtY2RhZi00ODlmLTkyNDEtMzIyMTEyZDE2ZjNjXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "rating": 8.2,
+   "runtime": "70 min",
+   "director": "",
+   "actors": "Úrsula Corberó, Álvaro Morte, Itziar Ituño",
+   "plot": "An unusual group of robbers attempts to carry out the most perfect robbery in Spanish history: stealing 2.4 billion euros from the Royal Mint of Spain."
+  },
+  {
+   "kind": "series",
+   "title": "Wednesday",
+   "year": "2022-",
+   "poster": "https://m.media-amazon.com/images/M/MV5BY2E1NDI5OWEtODJmYi00Nzg2LWI4MjUtODFiMTU2YWViOTU3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Fantasy"
+   ],
+   "rating": 8,
+   "runtime": "45 min",
+   "director": "",
+   "actors": "Jenna Ortega, Emma Myers, Hunter Doohan",
+   "plot": "Follows Wednesday Addams' years as a student, when she attempts to master her emerging psychic ability, thwart a killing spree, and solve the mystery that embroiled her parents."
+  },
+  {
+   "kind": "series",
+   "title": "The Witcher",
+   "year": "2019-",
+   "poster": "https://m.media-amazon.com/images/M/MV5BOTQzMzNmMzUtODgwNS00YTdhLTg5N2MtOWU1YTc4YWY3NjRlXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": 7.8,
+   "runtime": "60 min",
+   "director": "Tomek Baginski",
+   "actors": "Freya Allan, Anya Chalotra, Eamon Farren",
+   "plot": "Geralt of Rivia, a solitary monster hunter, struggles to find his place in a world where people often prove more wicked than beasts."
+  },
+  {
+   "kind": "series",
+   "title": "Black Mirror",
+   "year": "2011-",
+   "poster": "https://m.media-amazon.com/images/M/MV5BODcxMWI2NDMtYTc3NC00OTZjLWFmNmUtM2NmY2I1ODkxYzczXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "rating": 8.7,
+   "runtime": "60 min",
+   "director": "",
+   "actors": "Anjana Vasan, Cristin Milioti, Jesse Plemons",
+   "plot": "Featuring stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder..."
+  }
+ ],
+ "food": [
+  {
+   "kind": "food",
+   "title": "Lamb Biryani",
+   "category": "Lamb",
+   "cuisine": "India",
+   "poster": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
+   "genres": [
+    "Lamb",
+    "India"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Grind the cashew, poppy seeds and cumin seeds into a smooth paste, using as little water as possible",
+   "ingredients": [
+    {
+     "name": "Cashew nuts",
+     "measure": "12"
+    },
+    {
+     "name": "Khus khus",
+     "measure": "½ tbsp"
+    },
+    {
+     "name": "Cumin seeds",
+     "measure": "½ tbsp"
+    },
+    {
+     "name": "Onions",
+     "measure": "3 sliced thinly"
+    },
+    {
+     "name": "Ginger garlic paste",
+     "measure": "2 tsp"
+    },
+    {
+     "name": "Garlic",
+     "measure": "4 whole"
+    },
+    {
+     "name": "Mint",
+     "measure": "Leaves"
+    },
+    {
+     "name": "Cilantro",
+     "measure": "Leaves"
+    },
+    {
+     "name": "Saffron",
+     "measure": "½ tsp dissolved in ½ cup warm milk"
+    },
+    {
+     "name": "Ghee",
+     "measure": "2 tbsp"
+    },
+    {
+     "name": "Basmati rice",
+     "measure": "2 Cups"
+    },
+    {
+     "name": "Full fat yogurt",
+     "measure": "½ cup"
+    },
+    {
+     "name": "Cumin Seeds",
+     "measure": "1 tbsp"
+    },
+    {
+     "name": "Bay leaf",
+     "measure": "½"
+    },
+    {
+     "name": "Cinnamon",
+     "measure": "1 thin piece"
+    },
+    {
+     "name": "Cloves",
+     "measure": "3"
+    },
+    {
+     "name": "Cardamom",
+     "measure": "2"
+    },
+    {
+     "name": "Lamb",
+     "measure": "1 lb"
+    },
+    {
+     "name": "Red Chilli powder",
+     "measure": "1 tsp"
+    },
+    {
+     "name": "Biryani masala",
+     "measure": "1 tbsp"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=r7SYVSG5nxo",
+   "source": "http://www.relishthebite.com/restaurant-style-lamb-biryani/"
+  },
+  {
+   "kind": "food",
+   "title": "Katsu Chicken curry",
+   "category": "Chicken",
+   "cuisine": "Japanese",
+   "poster": "https://www.themealdb.com/images/media/meals/vwrpps1503068729.jpg",
+   "genres": [
+    "Chicken",
+    "Japanese"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Prep:15min  ›  Cook:30min  ›  Ready in:45min",
+   "ingredients": [
+    {
+     "name": "chicken breast",
+     "measure": "4 pounded to 1cm thickness"
+    },
+    {
+     "name": "plain flour",
+     "measure": "2 tablespoons"
+    },
+    {
+     "name": "egg",
+     "measure": "1 beaten"
+    },
+    {
+     "name": "breadcrumbs",
+     "measure": "100g fine"
+    },
+    {
+     "name": "vegetable oil",
+     "measure": "230ml frying"
+    },
+    {
+     "name": "sunflower oil",
+     "measure": "2 tablespoons"
+    },
+    {
+     "name": "onions",
+     "measure": "2 sliced"
+    },
+    {
+     "name": "garlic",
+     "measure": "5 chopped cloves"
+    },
+    {
+     "name": "carrot",
+     "measure": "2 sliced"
+    },
+    {
+     "name": "plain flour",
+     "measure": "2 tablespoons"
+    },
+    {
+     "name": "curry powder",
+     "measure": "4 teaspoons"
+    },
+    {
+     "name": "chicken stock",
+     "measure": "600ml"
+    },
+    {
+     "name": "honey",
+     "measure": "2 teaspoons"
+    },
+    {
+     "name": "soy sauce",
+     "measure": "4 teaspoons"
+    },
+    {
+     "name": "bay leaf",
+     "measure": "1"
+    },
+    {
+     "name": "garam masala",
+     "measure": "1 teaspoon"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=MWzxDFRtVbc",
+   "source": "http://allrecipes.co.uk/recipe/29578/chicken-katsu-curry.aspx"
+  },
+  {
+   "kind": "food",
+   "title": "Apam balik",
+   "category": "Dessert",
+   "cuisine": "Malaysian",
+   "poster": "https://www.themealdb.com/images/media/meals/adxcbq1619787919.jpg",
+   "genres": [
+    "Dessert",
+    "Malaysian"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Mix milk, oil and egg together",
+   "ingredients": [
+    {
+     "name": "Milk",
+     "measure": "200ml"
+    },
+    {
+     "name": "Oil",
+     "measure": "60ml"
+    },
+    {
+     "name": "Eggs",
+     "measure": "2"
+    },
+    {
+     "name": "Flour",
+     "measure": "1600g"
+    },
+    {
+     "name": "Baking Powder",
+     "measure": "3 tsp"
+    },
+    {
+     "name": "Salt",
+     "measure": "1/2 tsp"
+    },
+    {
+     "name": "Unsalted Butter",
+     "measure": "25g"
+    },
+    {
+     "name": "Sugar",
+     "measure": "45g"
+    },
+    {
+     "name": "Peanut Butter",
+     "measure": "3 tbs"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=6R8ffRRJcrg",
+   "source": "https://www.nyonyacooking.com/recipes/apam-balik~SJ5WuvsDf9WQ"
+  },
+  {
+   "kind": "food",
+   "title": "Poutine",
+   "category": "Miscellaneous",
+   "cuisine": "Canadian",
+   "poster": "https://www.themealdb.com/images/media/meals/uuyrrx1487327597.jpg",
+   "genres": [
+    "Miscellaneous",
+    "Canadian"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Heat oil in a deep fryer or deep heavy skillet to 365°F (185°C)",
+   "ingredients": [
+    {
+     "name": "Vegetable Oil",
+     "measure": "Dash"
+    },
+    {
+     "name": "Beef Gravy",
+     "measure": "1 Can"
+    },
+    {
+     "name": "Potatoes",
+     "measure": "5 thin cut"
+    },
+    {
+     "name": "Cheese Curds",
+     "measure": "2 cups"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=UVAMAoA2_WU",
+   "source": "http://www.food.com/recipe/real-canadian-poutine-113388"
+  },
+  {
+   "kind": "food",
+   "title": "Sushi",
+   "category": "Seafood",
+   "cuisine": "Japanese",
+   "poster": "https://www.themealdb.com/images/media/meals/g046bb1663960946.jpg",
+   "genres": [
+    "Seafood",
+    "Japanese"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "STEP 1",
+   "ingredients": [
+    {
+     "name": "Sushi Rice",
+     "measure": "300ml"
+    },
+    {
+     "name": "Rice wine",
+     "measure": "100ml"
+    },
+    {
+     "name": "Caster Sugar",
+     "measure": "2 tbs"
+    },
+    {
+     "name": "Mayonnaise",
+     "measure": "3 tbs"
+    },
+    {
+     "name": "Rice wine",
+     "measure": "1 tbs"
+    },
+    {
+     "name": "Soy Sauce",
+     "measure": "1 tbs"
+    },
+    {
+     "name": "Cucumber",
+     "measure": "1"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=ub68OxEypaY",
+   "source": "https://www.bbcgoodfood.com/recipes/simple-sushi"
+  },
+  {
+   "kind": "food",
+   "title": "Teriyaki Chicken Casserole",
+   "category": "Chicken",
+   "cuisine": "Japanese",
+   "poster": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg",
+   "genres": [
+    "Chicken",
+    "Japanese"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Preheat oven to 350° F",
+   "ingredients": [
+    {
+     "name": "soy sauce",
+     "measure": "3/4 cup"
+    },
+    {
+     "name": "water",
+     "measure": "1/2 cup"
+    },
+    {
+     "name": "brown sugar",
+     "measure": "1/4 cup"
+    },
+    {
+     "name": "ground ginger",
+     "measure": "1/2 teaspoon"
+    },
+    {
+     "name": "minced garlic",
+     "measure": "1/2 teaspoon"
+    },
+    {
+     "name": "cornstarch",
+     "measure": "4 Tablespoons"
+    },
+    {
+     "name": "chicken breasts",
+     "measure": "2"
+    },
+    {
+     "name": "stir-fry vegetables",
+     "measure": "1 (12 oz.)"
+    },
+    {
+     "name": "brown rice",
+     "measure": "3 cups"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=4aZr5hZXP_s",
+   "source": ""
+  },
+  {
+   "kind": "food",
+   "title": "Beef stroganoff",
+   "category": "Beef",
+   "cuisine": "Russian",
+   "poster": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
+   "genres": [
+    "Beef",
+    "Russian"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Heat the olive oil in a non-stick frying pan then add the sliced onion and cook on a medium heat until completely softened, so around 15 mins, adding a little splash of water if they start to stick at all",
+   "ingredients": [
+    {
+     "name": "Olive Oil",
+     "measure": "1 tbls"
+    },
+    {
+     "name": "Onions",
+     "measure": "1"
+    },
+    {
+     "name": "Garlic",
+     "measure": "1 clove"
+    },
+    {
+     "name": "Butter",
+     "measure": "1 tbsp"
+    },
+    {
+     "name": "Mushrooms",
+     "measure": "250g"
+    },
+    {
+     "name": "Beef Fillet",
+     "measure": "500g"
+    },
+    {
+     "name": "Plain Flour",
+     "measure": "1tbsp"
+    },
+    {
+     "name": "Creme Fraiche",
+     "measure": "150g"
+    },
+    {
+     "name": "English Mustard",
+     "measure": "1 tbsp"
+    },
+    {
+     "name": "Beef Stock",
+     "measure": "100ml"
+    },
+    {
+     "name": "Parsley",
+     "measure": "Topping"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=PQHgQX1Ss74",
+   "source": "https://www.bbcgoodfood.com/recipes/beef-stroganoff"
+  },
+  {
+   "kind": "food",
+   "title": "Hot and Sour Soup",
+   "category": "Pork",
+   "cuisine": "Chinese",
+   "poster": "https://www.themealdb.com/images/media/meals/1529445893.jpg",
+   "genres": [
+    "Pork",
+    "Chinese"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "STEP 1 - MAKING THE SOUP",
+   "ingredients": [
+    {
+     "name": "Mushrooms",
+     "measure": "1/3 cup"
+    },
+    {
+     "name": "Wood Ear Mushrooms",
+     "measure": "1/3 cup"
+    },
+    {
+     "name": "Tofu",
+     "measure": "2/3 Cup"
+    },
+    {
+     "name": "Pork",
+     "measure": "1/2 cup"
+    },
+    {
+     "name": "Chicken Stock",
+     "measure": "2-1/2 cups"
+    },
+    {
+     "name": "Salt",
+     "measure": "1/2 tsp"
+    },
+    {
+     "name": "Sugar",
+     "measure": "1/4 tsp"
+    },
+    {
+     "name": "Sesame Seed Oil",
+     "measure": "1 tsp"
+    },
+    {
+     "name": "Pepper",
+     "measure": "1/4 tsp"
+    },
+    {
+     "name": "Hotsauce",
+     "measure": "1/2 tsp"
+    },
+    {
+     "name": "Vinegar",
+     "measure": "1-½ cups"
+    },
+    {
+     "name": "Soy Sauce",
+     "measure": "1 tsp"
+    },
+    {
+     "name": "Cornstarch",
+     "measure": "1 tbs"
+    },
+    {
+     "name": "Water",
+     "measure": "2 tbs"
+    },
+    {
+     "name": "Spring Onions",
+     "measure": "1/4 cup"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=KgV9Zq3aSTo",
+   "source": "https://sueandgambo.com/pages/chinese-hot-and-sour-soup"
+  },
+  {
+   "kind": "food",
+   "title": "Lasagne",
+   "category": "Pasta",
+   "cuisine": "Italian",
+   "poster": "https://www.themealdb.com/images/media/meals/wtsvxx1511296896.jpg",
+   "genres": [
+    "Pasta",
+    "Italian"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Heat the oil in a large saucepan",
+   "ingredients": [
+    {
+     "name": "Olive Oil",
+     "measure": "1 tblsp"
+    },
+    {
+     "name": "Bacon",
+     "measure": "2"
+    },
+    {
+     "name": "Onion",
+     "measure": "1 finely chopped"
+    },
+    {
+     "name": "Celery",
+     "measure": "1 Stick"
+    },
+    {
+     "name": "Carrots",
+     "measure": "1 medium"
+    },
+    {
+     "name": "Garlic",
+     "measure": "2 cloves chopped"
+    },
+    {
+     "name": "Minced Beef",
+     "measure": "500g"
+    },
+    {
+     "name": "Tomato Puree",
+     "measure": "1 tbls"
+    },
+    {
+     "name": "Chopped Tomatoes",
+     "measure": "800g"
+    },
+    {
+     "name": "Honey",
+     "measure": "1 tblsp"
+    },
+    {
+     "name": "Lasagne Sheets",
+     "measure": "500g"
+    },
+    {
+     "name": "Creme Fraiche",
+     "measure": "400ml"
+    },
+    {
+     "name": "Mozzarella Balls",
+     "measure": "125g"
+    },
+    {
+     "name": "Parmesan Cheese",
+     "measure": "50g"
+    },
+    {
+     "name": "Basil Leaves",
+     "measure": "Topping"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=gfhfsBPt46s",
+   "source": "https://www.bbcgoodfood.com/recipes/classic-lasagne"
+  },
+  {
+   "kind": "food",
+   "title": "Spaghetti Bolognese",
+   "category": "Beef",
+   "cuisine": "Italian",
+   "poster": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
+   "genres": [
+    "Beef",
+    "Italian"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Put the onion and oil in a large pan and fry over a fairly high heat for 3-4 mins",
+   "ingredients": [
+    {
+     "name": "onions",
+     "measure": "2"
+    },
+    {
+     "name": "olive oil",
+     "measure": "1tbsp"
+    },
+    {
+     "name": "garlic",
+     "measure": "1 clove"
+    },
+    {
+     "name": "lean minced beef",
+     "measure": "500g"
+    },
+    {
+     "name": "mushrooms",
+     "measure": "90g"
+    },
+    {
+     "name": "dried oregano",
+     "measure": "1tsp"
+    },
+    {
+     "name": "tomatoes",
+     "measure": "400g can"
+    },
+    {
+     "name": "hot beef stock",
+     "measure": "300ml"
+    },
+    {
+     "name": "tomato puree",
+     "measure": "1tbsp"
+    },
+    {
+     "name": "worcestershire sauce",
+     "measure": "1tbsp"
+    },
+    {
+     "name": "spaghetti",
+     "measure": "350g"
+    },
+    {
+     "name": "parmesan",
+     "measure": "Topping"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=-gF8d-fitkU",
+   "source": ""
+  },
+  {
+   "kind": "food",
+   "title": "Cassava pizza",
+   "category": "Pork",
+   "cuisine": "Venezuela",
+   "poster": "https://www.themealdb.com/images/media/meals/lrfdwz1764438393.jpg",
+   "genres": [
+    "Pork",
+    "Venezuela"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Preheat the oven to 200ºC",
+   "ingredients": [
+    {
+     "name": "Casabe",
+     "measure": "6 cut thick slices"
+    },
+    {
+     "name": "Tomato Sauce",
+     "measure": "450g"
+    },
+    {
+     "name": "Chorizo",
+     "measure": "225g"
+    },
+    {
+     "name": "Turkey Ham",
+     "measure": "225g"
+    },
+    {
+     "name": "Sweetcorn",
+     "measure": "75g"
+    },
+    {
+     "name": "Green Olives",
+     "measure": "40g"
+    },
+    {
+     "name": "Paprika",
+     "measure": "55g"
+    },
+    {
+     "name": "Mozzarella",
+     "measure": "50g"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=3fK4zsa2AYM",
+   "source": "https://goya.es/en/recipes/cassava-pizza"
+  },
+  {
+   "kind": "food",
+   "title": "Pizza Express Margherita",
+   "category": "Miscellaneous",
+   "cuisine": "Italian",
+   "poster": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg",
+   "genres": [
+    "Miscellaneous",
+    "Italian"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "1 Preheat the oven to 230°C",
+   "ingredients": [
+    {
+     "name": "Water",
+     "measure": "150ml"
+    },
+    {
+     "name": "Sugar",
+     "measure": "1 tsp"
+    },
+    {
+     "name": "Yeast",
+     "measure": "15g"
+    },
+    {
+     "name": "Plain Flour",
+     "measure": "225g"
+    },
+    {
+     "name": "Salt",
+     "measure": "1 1/2 tsp"
+    },
+    {
+     "name": "Olive Oil",
+     "measure": "Drizzle"
+    },
+    {
+     "name": "Passata",
+     "measure": "80g"
+    },
+    {
+     "name": "Mozzarella",
+     "measure": "70g"
+    },
+    {
+     "name": "Oregano",
+     "measure": "Peeled and Sliced"
+    },
+    {
+     "name": "Basil",
+     "measure": "Leaves"
+    },
+    {
+     "name": "Black Pepper",
+     "measure": "Pinch"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=Mt5lgUZRoUg",
+   "source": "https://www.dailymail.co.uk/femail/food/article-8240361/Pizza-Express-release-secret-recipe-Margherita-Pizza-make-home.html"
+  },
+  {
+   "kind": "food",
+   "title": "Pad See Ew",
+   "category": "Chicken",
+   "cuisine": "Thai",
+   "poster": "https://www.themealdb.com/images/media/meals/uuuspp1468263334.jpg",
+   "genres": [
+    "Chicken",
+    "Thai"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Mix Sauce in small bowl",
+   "ingredients": [
+    {
+     "name": "rice stick noodles",
+     "measure": "6oz/180g"
+    },
+    {
+     "name": "dark soy sauce",
+     "measure": "2 tbsp"
+    },
+    {
+     "name": "oyster sauce",
+     "measure": "2 tbsp"
+    },
+    {
+     "name": "soy sauce",
+     "measure": "2 tsp"
+    },
+    {
+     "name": "white vinegar",
+     "measure": "2 tsp"
+    },
+    {
+     "name": "sugar",
+     "measure": "2 tsp"
+    },
+    {
+     "name": "water",
+     "measure": "2 tbsp"
+    },
+    {
+     "name": "peanut oil",
+     "measure": "2 tbsp"
+    },
+    {
+     "name": "garlic",
+     "measure": "2 cloves"
+    },
+    {
+     "name": "Chicken",
+     "measure": "1 cup"
+    },
+    {
+     "name": "Egg",
+     "measure": "1"
+    },
+    {
+     "name": "Chinese broccoli",
+     "measure": "4 cups"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=Ohy1DELF4is",
+   "source": ""
+  },
+  {
+   "kind": "food",
+   "title": "Thai Green Curry",
+   "category": "Chicken",
+   "cuisine": "Thai",
+   "poster": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg",
+   "genres": [
+    "Chicken",
+    "Thai"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Put the potatoes in a pan of boiling water and cook for 5 minutes",
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "measure": "225g new"
+    },
+    {
+     "name": "green beans",
+     "measure": "100g"
+    },
+    {
+     "name": "sunflower oil",
+     "measure": "1 tbsp"
+    },
+    {
+     "name": "garlic",
+     "measure": "1 clove"
+    },
+    {
+     "name": "Thai green curry paste",
+     "measure": "4 tsp"
+    },
+    {
+     "name": "coconut milk",
+     "measure": "400ml"
+    },
+    {
+     "name": "Thai fish sauce",
+     "measure": "2 tsp"
+    },
+    {
+     "name": "Sugar",
+     "measure": "1 tsp"
+    },
+    {
+     "name": "Chicken",
+     "measure": "450g boneless"
+    },
+    {
+     "name": "lime",
+     "measure": "2 fresh kaffir leaves"
+    },
+    {
+     "name": "basil",
+     "measure": "handfull"
+    },
+    {
+     "name": "Rice",
+     "measure": "Boiled"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=LIbKVpBQKJI",
+   "source": "http://www.bbcgoodfood.com/recipes/3235/thai-green-chicken-curry"
+  },
+  {
+   "kind": "food",
+   "title": "Red curry chicken kebabs",
+   "category": "Chicken",
+   "cuisine": "Thai",
+   "poster": "https://www.themealdb.com/images/media/meals/prjve31763486864.jpg",
+   "genres": [
+    "Chicken",
+    "Thai"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "step 1",
+   "ingredients": [
+    {
+     "name": "Chicken Breasts",
+     "measure": "2"
+    },
+    {
+     "name": "Thai Red Curry Paste",
+     "measure": "2 tblsp"
+    },
+    {
+     "name": "Coconut Milk",
+     "measure": "2 tblsp"
+    },
+    {
+     "name": "Red Pepper",
+     "measure": "1 chopped"
+    },
+    {
+     "name": "Courgettes",
+     "measure": "1 chopped"
+    },
+    {
+     "name": "Red Onions",
+     "measure": "1 cut thin wedges"
+    },
+    {
+     "name": "Lime",
+     "measure": "To serve"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=XJscdFRT8_8",
+   "source": "https://www.bbcgoodfood.com/recipes/red-curry-chicken-kebabs"
+  },
+  {
+   "kind": "food",
+   "title": "Ramen Noodles with Boiled Egg",
+   "category": "Miscellaneous",
+   "cuisine": "Chinese",
+   "poster": "https://www.themealdb.com/images/media/meals/ip5xtp1769779958.jpg",
+   "genres": [
+    "Miscellaneous",
+    "Chinese"
+   ],
+   "rating": null,
+   "runtime": "",
+   "director": "",
+   "actors": "",
+   "plot": "Boil: Bring water to a boil, gently add eggs, and cook for exactly 6½ to 7 minutes",
+   "ingredients": [
+    {
+     "name": "Noodles",
+     "measure": "1 Packet"
+    },
+    {
+     "name": "Water",
+     "measure": "2 cups"
+    },
+    {
+     "name": "Egg",
+     "measure": "1 large"
+    },
+    {
+     "name": "Soy Sauce",
+     "measure": "1 tbsp"
+    },
+    {
+     "name": "Chilli Sauce",
+     "measure": "1/2 tsp"
+    },
+    {
+     "name": "Spring Onions",
+     "measure": "1 tbls"
+    },
+    {
+     "name": "Salt",
+     "measure": "1/2 tsp"
+    },
+    {
+     "name": "Pepper",
+     "measure": "1/2 tbs"
+    }
+   ],
+   "youtube": "https://www.youtube.com/watch?v=AbJNVnkndS4",
+   "source": ""
+  }
+ ]
+}
