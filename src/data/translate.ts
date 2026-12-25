@@ -90,6 +90,23 @@ export const GENRE_RU: Record<string, string> = {
   'South African': 'Южноафриканская',
   'Australian': 'Австралийская',
   'New Zealander': 'Новозеландская',
+  'Algerian': 'Алжирская',
+  'Argentina': 'Аргентинская',
+  'Filipino': 'Филиппинская',
+  'France': 'Французская',
+  'United States': 'Американская',
+  'Uruguayan': 'Уругвайская',
+  'India': 'Индийская',
+  'Netherlands': 'Голландская',
+  'Ukrainian': 'Украинская',
+  'Norway': 'Норвежская',
+  'Kenyan': 'Кенийская',
+  'Saudi Arabian': 'Саудовская',
+  'Slovakia': 'Словацкая',
+  'Syrian': 'Сирийская',
+  'Singaporean': 'Сингапурская',
+  'Welsh': 'Уэльская',
+  'Tunisia': 'Тунисская',
 };
 
 export function translateGenre(genre: string): string {

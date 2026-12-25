@@ -9,7 +9,13 @@ import type {
   CardState,
 } from '../types';
 import { CARDS, CARD_BY_ID, emptyState, pickDeck } from '../data/catalog';
-import { createLocalTransport, type Transport, type ConnStatus } from '../sync/transport';
+import {
+  createLocalTransport,
+  createMultiTransport,
+  type Transport,
+  type ConnStatus,
+} from '../sync/transport';
+import { AutoSyncTransport } from '../sync/autosync';
 
 const STORAGE_KEY = 'pairpick.state.v1';
 const IDENTITY_KEY = 'pairpick.identity.v1';
@@ -49,11 +55,14 @@ interface AppState {
   transport: Transport | null;
   connStatus: ConnStatus;
   mode: 'local' | 'p2p';
+  /** Оверлей «вы нашлись» — показывается при первом соединении с партнёром */
+  foundOverlay: boolean;
 
   // actions
   setCategory: (c: Category) => void;
   swipe: (cardId: string, like: boolean) => void;
   dismissMatch: () => void;
+  dismissFound: () => void;
   resetSession: () => void;
   connect: (mode: 'local' | 'p2p', transport: Transport) => void;
   disconnect: () => void;
@@ -123,6 +132,7 @@ export const useApp = create<AppState>((set, get) => ({
   transport: null,
   connStatus: 'offline',
   mode: 'local',
+  foundOverlay: false,
 
   setCategory: (category) => {
     const exclude = new Set(get().state.matches.map((m) => m.cardId));
@@ -171,6 +181,8 @@ export const useApp = create<AppState>((set, get) => ({
 
   dismissMatch: () => set({ matchOverlay: null }),
 
+  dismissFound: () => set({ foundOverlay: false }),
+
   resetSession: () => {
     const fresh = emptyState();
     persist(fresh);
@@ -185,7 +197,15 @@ export const useApp = create<AppState>((set, get) => ({
 
   connect: (mode, transport) => {
     get().transport?.close();
-    transport.onStatus((s) => set({ connStatus: s }));
+    transport.onStatus((s) => {
+      const prev = get().connStatus;
+      set({ connStatus: s });
+      // Партнёр появился (или связь восстановилась) — обменяемся состоянием
+      if (s === 'online' && prev !== 'online') {
+        transport.send({ type: 'hello', from: get().me.id, name: get().me.name });
+        transport.send({ type: 'state', from: get().me.id, state: get().state });
+      }
+    });
     transport.onMessage((msg) => get().receive(msg));
     set({ transport, mode });
     transport.send({ type: 'hello', from: get().me.id, name: get().me.name });
@@ -238,10 +258,30 @@ export const useApp = create<AppState>((set, get) => ({
   },
 }));
 
-// Локальный транспорт (BroadcastChannel) включается автоматически:
-// вкладки/устройства одного браузера синхронизируются сразу.
-if (typeof BroadcastChannel !== 'undefined') {
-  useApp.getState().connect('local', createLocalTransport('pairpick-sync'));
+// Автоподключение: устройства находят друг друга сами, без кодов и паролей.
+// BroadcastChannel синхронизирует вкладки одного браузера, AutoSyncTransport —
+// реальные устройства через публичные ретрансляторы (P2P WebRTC).
+function bootstrap() {
+  const local =
+    typeof BroadcastChannel !== 'undefined' ? createLocalTransport('pairpick-sync') : null;
+
+  const auto = new AutoSyncTransport({
+    onPartnerFound: () => {
+      // Эффект «вы нашлись» — только при первом соединении с партнёром.
+      // Показываем напрямую: подписка на статус может ещё не обновиться.
+      useApp.setState({ foundOverlay: true });
+      if (navigator.vibrate) navigator.vibrate([40, 60, 120]);
+    },
+  });
+
+  const transports = local ? [local, auto] : [auto];
+  // Статус пары берём от P2P-автопоиска, чтобы честно показывать «в поиске» / «в паре»
+  const multi = createMultiTransport(transports, auto);
+  useApp.getState().connect('p2p', multi);
+}
+
+if (typeof window !== 'undefined') {
+  bootstrap();
 }
 
 /** Все карточки для отладки/списка */

@@ -3,6 +3,7 @@ import type { Card, Category } from '../types';
 import { translateGenre, translateGenres } from './translate';
 import { translateIngredient } from './ingredients-ru';
 import { RU_TITLE, RU_PLOT } from './ru';
+import { FOOD_RU } from './food-ru';
 
 const raw = catalog as unknown as {
   movies: Omit<Card, 'id' | 'kind'>[];
@@ -21,6 +22,7 @@ function localize(c: Omit<Card, 'id' | 'kind'>): Omit<Card, 'id' | 'kind'> {
   const out: Omit<Card, 'id' | 'kind'> = { ...c };
   out.genres = translateGenres(c.genres);
   if (RU_TITLE[c.title]) out.title = RU_TITLE[c.title];
+  else if (FOOD_RU[c.title]) out.title = FOOD_RU[c.title];
   if (RU_PLOT[c.title]) out.plot = RU_PLOT[c.title];
   if (c.cuisine) out.cuisine = translateGenre(c.cuisine);
   if (c.category) out.category = translateGenre(c.category);

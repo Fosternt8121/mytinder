@@ -97,11 +97,48 @@
   transform: scale(0.96);
 }
 
-.sync-btn.is-online {
+.sync-btn--online {
   color: #fff;
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #f472b6, #db2777);
   border-color: transparent;
-  box-shadow: 0 8px 20px -8px rgba(16, 185, 129, 0.7);
+  box-shadow: 0 8px 20px -8px rgba(219, 39, 119, 0.7);
+}
+
+.sync-btn--connecting {
+  color: var(--primary);
+  background: var(--primary-soft);
+  border-color: var(--primary);
+}
+
+.sync-btn__icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.sync-btn__ping {
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 2px solid var(--primary);
+  animation: syncPing 1.4s ease-out infinite;
+}
+
+@keyframes syncPing {
+  0% { transform: scale(0.55); opacity: 0.9; }
+  100% { transform: scale(1.7); opacity: 0; }
+}
+
+.sync-btn--online .sync-btn__icon {
+  animation: heartThump 1.7s ease-in-out infinite;
+}
+
+@keyframes heartThump {
+  0%, 100% { transform: scale(1); }
+  12% { transform: scale(1.25); }
+  24% { transform: scale(1); }
+  36% { transform: scale(1.15); }
+  48% { transform: scale(1); }
 }
 
 .sync-btn__label {
@@ -1727,4 +1764,160 @@
 .sync__copy-text:disabled {
   opacity: 0.5;
   cursor: default;
+}
+
+/* ---------- Радар поиска партнёра (панель) ---------- */
+.sync__radar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 132px;
+  height: 132px;
+  margin: 6px auto 2px;
+}
+
+.sync__radar-core {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  color: var(--primary);
+  background: var(--primary-soft);
+  border: 1px solid var(--border);
+}
+
+.sync__radar.is-online .sync__radar-core {
+  color: #fff;
+  background: linear-gradient(135deg, #f472b6, #db2777);
+  border-color: transparent;
+  box-shadow: 0 10px 30px -10px rgba(219, 39, 119, 0.8);
+  animation: heartThump 1.7s ease-in-out infinite;
+}
+
+.radar-wave {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--primary);
+  opacity: 0;
+  animation: radarWave 2.4s ease-out infinite;
+}
+
+.radar-wave--2 { animation-delay: 0.8s; }
+.radar-wave--3 { animation-delay: 1.6s; }
+
+@keyframes radarWave {
+  0% { transform: scale(0.45); opacity: 0.75; }
+  100% { transform: scale(1.15); opacity: 0; }
+}
+
+.sync__hint {
+  margin: 4px 0 2px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+
+/* ---------- Оверлей «вы нашлись» ---------- */
+.found {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 40%, rgba(219, 39, 119, 0.28), rgba(10, 6, 20, 0.82) 70%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  animation: foundIn 0.4s ease both;
+}
+
+@keyframes foundIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.found__hearts {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.found__heart {
+  position: absolute;
+  bottom: -40px;
+  color: #f472b6;
+  opacity: 0;
+  animation-name: heartRise;
+  animation-timing-function: ease-in;
+  animation-iteration-count: infinite;
+  filter: drop-shadow(0 4px 10px rgba(244, 114, 182, 0.6));
+}
+
+@keyframes heartRise {
+  0% { transform: translateY(0) scale(0.6) rotate(-8deg); opacity: 0; }
+  12% { opacity: 1; }
+  85% { opacity: 0.9; }
+  100% { transform: translateY(-105vh) scale(1.15) rotate(10deg); opacity: 0; }
+}
+
+.found__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  animation: foundPop 0.6s cubic-bezier(0.22, 1.4, 0.36, 1) both;
+}
+
+@keyframes foundPop {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.found__ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
+  color: #fff;
+  background: linear-gradient(135deg, #f472b6, #db2777);
+  box-shadow: 0 16px 44px -12px rgba(219, 39, 119, 0.9);
+  animation: heartThump 1.7s ease-in-out infinite;
+}
+
+.found__ring::before,
+.found__ring::after {
+  content: '';
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+  border: 2px solid rgba(244, 114, 182, 0.6);
+  animation: radarWave 2.2s ease-out infinite;
+}
+
+.found__ring::after { animation-delay: 1.1s; }
+
+.found__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  color: #fff;
+}
+
+.found__text {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
 }

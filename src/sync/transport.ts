@@ -42,3 +42,44 @@ export function createLocalTransport(channelName: string): Transport {
     close: () => ch.close(),
   };
 }
+
+/**
+ * Объединяет несколько транспортов в один: сообщения уходят во все,
+ * принимаются от любого. Статус пары берётся у «главного» транспорта
+ * (обычно P2P-автопоиска) — чтобы индикатор честно показывал поиск партнёра,
+ * а не локальные вкладки.
+ */
+export function createMultiTransport(transports: Transport[], statusFrom?: Transport): Transport {
+  const msgHandlers = new Set<(m: SyncMessage) => void>();
+  const statusHandlers = new Set<(s: ConnStatus) => void>();
+  let status: ConnStatus = 'offline';
+
+  for (const t of transports) {
+    t.onMessage((m) => {
+      for (const h of msgHandlers) h(m);
+    });
+  }
+
+  const source = statusFrom ?? transports[0];
+  source?.onStatus((s) => {
+    status = s;
+    for (const h of statusHandlers) h(s);
+  });
+
+  return {
+    kind: 'p2p',
+    send: (msg) => {
+      for (const t of transports) t.send(msg);
+    },
+    onMessage: (h) => {
+      msgHandlers.add(h);
+    },
+    onStatus: (h) => {
+      statusHandlers.add(h);
+      h(status);
+    },
+    close: () => {
+      for (const t of transports) t.close();
+    },
+  };
+}
