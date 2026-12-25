@@ -79,6 +79,15 @@ function persist(state: SyncState) {
   }
 }
 
+/** ID карточек, по которым я уже принял решение (лайк/дизлайк) или которые уже в находках. */
+function seenIds(state: SyncState): Set<string> {
+  const ids = new Set(state.matches.map((m) => m.cardId));
+  for (const [id, cs] of Object.entries(state.cards)) {
+    if (cs.likedBy.includes('me') || cs.passedBy.includes('me')) ids.add(id);
+  }
+  return ids;
+}
+
 /** Применяет лайк/дизлайк к состоянию и возвращает true, если произошла «Находка». */
 function applySwipe(
   state: SyncState,
@@ -122,11 +131,13 @@ function applySwipe(
   return { state: next2, match };
 }
 
+const initialState = loadState();
+
 export const useApp = create<AppState>((set, get) => ({
   me: loadIdentity(),
-  state: loadState(),
+  state: initialState,
   category: 'all',
-  deck: pickDeck('all', new Set()),
+  deck: pickDeck('all', seenIds(initialState)),
   matchOverlay: null,
   pending: null,
   transport: null,
@@ -135,19 +146,35 @@ export const useApp = create<AppState>((set, get) => ({
   foundOverlay: false,
 
   setCategory: (category) => {
-    const exclude = new Set(get().state.matches.map((m) => m.cardId));
-    set({ category, deck: pickDeck(category, exclude) });
+    set({ category, deck: pickDeck(category, seenIds(get().state)) });
   },
 
   swipe: (cardId, like) => {
-    const { state, transport, me, deck } = get();
+    const { state, transport, me, deck, category } = get();
     const side: Side = 'me';
 
     const { state: next, match } = applySwipe(state, cardId, side, like);
     persist(next);
 
-    // Следующая карточка в колоде
-    const nextDeck = deck.filter((c) => c.id !== cardId);
+    // Из колоды убираем карточку и всё, по чему я уже голосовал (лайк/дизлайк),
+    // иначе дизлайкнутые возвращались после подгрузки похожих
+    const seen = seenIds(next);
+    let nextDeck = deck.filter((c) => c.id !== cardId && !seen.has(c.id));
+
+    if (like && !match) {
+      // Показываем похожее: подкидываем карточки того же направления вперёд
+      const card = CARD_BY_ID[cardId];
+      if (card) {
+        const exclude = new Set([...seen, ...nextDeck.map((c) => c.id)]);
+        const similar = pickDeck(card.kind, exclude, cardId);
+        nextDeck = [...similar, ...nextDeck];
+      }
+    }
+
+    // Догружаем колоду, если опустела (только непросмотренные)
+    if (nextDeck.length === 0) {
+      nextDeck = pickDeck(category, seen);
+    }
 
     set({
       state: next,
@@ -155,25 +182,6 @@ export const useApp = create<AppState>((set, get) => ({
       pending: like ? cardId : null,
       matchOverlay: match ?? null,
     });
-
-    if (like && !match) {
-      // Показываем похожее: подкидываем карточки того же направления вперёд
-      const card = CARD_BY_ID[cardId];
-      if (card) {
-        const similar = pickDeck(
-          card.kind,
-          new Set([...next.matches.map((m) => m.cardId), ...nextDeck.map((c) => c.id)]),
-          cardId,
-        );
-        set({ deck: [...similar, ...nextDeck] });
-      }
-    }
-
-    // Догружаем колоду, если опустела
-    if (nextDeck.length === 0) {
-      const exclude = new Set([...next.matches.map((m) => m.cardId)]);
-      set({ deck: pickDeck(get().category, exclude) });
-    }
 
     // Отправляем свайп партнёру
     transport?.send({ type: 'swipe', from: me.id, cardId, like, side });
@@ -236,7 +244,11 @@ export const useApp = create<AppState>((set, get) => ({
         // Партнёр прислал полное состояние — мержим по rev
         if (msg.state.rev > state.rev) {
           persist(msg.state);
-          set({ state: msg.state });
+          const seen = seenIds(msg.state);
+          set({
+            state: msg.state,
+            deck: get().deck.filter((c) => !seen.has(c.id)),
+          });
         }
         break;
       }
