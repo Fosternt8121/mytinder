@@ -795,6 +795,57 @@
   white-space: nowrap;
 }
 
+/* ---------- Кино-дневник: оценки и отметка «посмотрели» ---------- */
+.matches__watched {
+  font-style: normal;
+  color: var(--text-3);
+  font-weight: 600;
+}
+
+.match-row__diary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 3px;
+}
+
+.match-stars {
+  display: inline-flex;
+  gap: 1px;
+}
+
+.match-stars button {
+  display: grid;
+  place-items: center;
+  padding: 2px;
+  color: var(--text-3);
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.match-stars button:hover {
+  transform: scale(1.2);
+}
+
+.match-stars button.is-on {
+  color: #fbbf24;
+}
+
+.match-row__watched {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  color: var(--text-3);
+  background: var(--surface-soft);
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.match-row__watched.is-on {
+  color: #34d399;
+  background: rgba(52, 211, 153, 0.14);
+}
+
 /* ---------- Оверлей «Находка» ---------- */
 .match {
   position: fixed;
